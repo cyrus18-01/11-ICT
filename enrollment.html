@@ -1,0 +1,199 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enrollment</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="splash">
+    <div class="splash-content">
+        <img src="school logo.png" alt="Buenasher Learning Aademy Logo" class="fade-in">
+</div>
+</div>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Buenasher Learning Academy</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="enrollment.html">Join Us</a></li>
+                <li><a href="grounds pic.html">Picture of School</a></li>
+            </ul>
+        </div>
+    </nav>
+     <header class="hero">
+        <div>
+            <h1>Join Us</h1>
+            <p>To Make your Future Brighter</p>
+        </div>
+    </header>
+
+<div class="registration-container">
+    <header class="form-header">
+        <h1 style="font-size: 2 rem;">REGISTRATION FORM</h1>
+        <p style="font-size: 0.8rem; font-weight: bold;">SCHOOL YEAR 2026-2027</p>
+    </header>
+
+    <form>
+        <section class="form-section">
+            <h3 class="section-divider">Student Information</h3>
+            <div class="grid-layout">
+                <div class="input-container"><input type="text" required placeholder=" "><label>Last Name</label></div>
+                <div class="input-container"><input type="text" required placeholder=" "><label>First Name</label></div>
+                <div class="input-container"><input type="text" placeholder=" "><label>Middle Name</label></div>
+            </div>
+
+            <div class="grid-layout">
+                <div class="input-group"><label>Birthdate</label><input type="date" required></div>
+                <div class="input-container"><input type="text" placeholder=" "><label>LRN</label></div>
+            </div>
+
+            <div class="grid-layout">
+                <div class="input-container"><input type="number" placeholder=" "><label>Age</label></div>
+                <div class="input-container"><input type="text" placeholder=" "><label>Sex(Male/Female)</label></div>
+                <div class="input-container"><input type="text" placeholder=" "><label>Religion</label></div>
+            </div>
+
+            <div class="input-container full-width"><input type="text" placeholder=" "><label>Home Address (House No./Street/Brgy/City/Province)</label></div>
+            <div class="input-container full-width"><input type="text" placeholder=" "><label>Last School Attended</label></div>
+        </section>
+
+        <section class="form-section">
+    <h3 class="section-divider">Incoming Grade Level</h3>
+    <div class="grid-layout">
+        <div class="input-group">
+            <label style="position:static; font-size: 14px;">Select Grade Level</label>
+            <select id="gradeLevel" name="gradeLevel" onchange="toggleStrand()">
+                <option value="" disabled selected>-- Choose Level --</option>
+                <optgroup label="Pre-School">
+                    <option value="nursery">Nursery</option>
+                    <option value="kinder">Kinder</option>
+                </optgroup>
+                <optgroup label="Elementary">
+                    <option value="1">Grade 1</option>
+                    <option value="2">Grade 2</option>
+                    <option value="3">Grade 3</option>
+                    <option value="4">Grade 4</option>
+                    <option value="5">Grade 5</option>
+                    <option value="6">Grade 6</option>
+                </optgroup>
+                <optgroup label="Junior High School">
+                    <option value="7">Grade 7</option>
+                    <option value="8">Grade 8</option>
+                    <option value="9">Grade 9</option>
+                    <option value="10">Grade 10</option>
+                </optgroup>
+                <optgroup label="Senior High School">
+                    <option value="11">Grade 11</option>
+                    <option value="12">Grade 12</option>
+                </optgroup>
+            </select>
+        </div>
+
+        <div id="strandSection" class="input-group" style="display: none;">
+            <label style="position:static; font-size: 14px;">Select SHS Strand</label>
+            <select name="strand" style="width: 100%; padding: 10px; border-radius: 4px;">
+                <option value="" disabled selected>-- Select Strand --</option>
+                <option value="ABM">ABM (Accountancy, Business, and Management)</option>
+                <option value="HUMSS">HUMSS (Humanities and Social Sciences)</option>
+                <option value="STEM">STEM (Science, Technology, Engineering, and Mathematics)</option>
+                <option value="GAS">GAS (General Academic Strand)</option>
+                <option value="ICT">ICT (Information and Communication Technology)</option>
+            </select>
+        </div>
+    </div>
+</section>
+
+<section class="form-section">
+    <h3 class="section-divider">Document Requirements</h3>
+    <div class="upload-container">
+        <div class="upload-box">
+            <p>Upload Report Card</p>
+            <input type="file" id="imageInput" accept="image/*" onchange="previewImage(event)">
+            <label for="imageInput" class="file-label">Choose File</label>
+            <div id="previewWrap">
+                <img id="imagePreview" src="#" alt="Image Preview" style="display:none; max-width: 100%; margin-top: 10px; border-radius: 8px;">
+            </div>
+        </div>
+    </div>
+</section>
+
+        <section class="form-section">
+            <h3 class="section-divider">Family Information</h3>
+            <div class="family-grid">
+                <div class="family-col">
+                    <p class="sub-label">Name of Guardian</p>
+                    <div class="input-container"><input type="text" placeholder=" "><label>Ful Name</label></div>
+                    <div class="input-container"><input type="text" placeholder=" "><label>Relationship</label></div>
+                    <div class="input-container"><input type="text" placeholder=" "><label>Contact no.</label></div>
+                </div>
+                <div class="family-col">
+                    <p class="sub-label">Mother's Maiden Name</p>
+                    <input type="text" placeholder="Full Name">
+                    <input type="text" placeholder="Contact No.">
+                </div>
+                <div class="family-col">
+                    <p class="sub-label">Name of Father</p>
+                    <input type="text" placeholder="Full Name">
+                    <input type="tel" placeholder="Contact No.">
+                </div>
+            </div>
+        </section>
+
+        <section class="form-section id-sheet">
+    <h3 class="section-divider">I.D. INFORMATION SHEET (FOR RFID)</h3>
+    <div class="grid-layout id-grid-container">
+        <div class="id-details-col">
+            <div class="grid-layout">
+                <div class="family-col">
+                    <p class="sub-label">Student Details</p>
+                    <input type="text" placeholder="Last Name">
+                    <input type="text" placeholder="First Name">
+                    <input type="date" placeholder="Birthday">
+                </div>
+                <div class="family-col">
+                    <p class="sub-label">Guardian's Details</p>
+                    <input type="text" placeholder="Guardian Name">
+                    <input type="tel" placeholder="Contact No.">
+                    <input type="text" placeholder="Telegram ID/Email">
+                </div>
+            </div>
+        </div>
+
+        <div class="id-photo-col">
+            <p class="sub-label">Formal Picture</p>
+            <div class="photo-placeholder" onclick="document.getElementById('idPhotoInput').click();">
+                <input type="file" id="idPhotoInput" hidden accept="image/*" onchange="previewIDImage(event)">
+                <img id="idPhotoPreview" src="#" alt="Preview" style="display:none; width: 100%; height: 100%; object-fit: cover; border-radius: 4px;">
+                <div id="upload-text">
+                    <span style="font-size: 2rem;">+</span>
+                    <p style="font-size: 0.7rem;">Click to Upload<br>(2x2 Size)</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <div style="text-align: center; margin-top: 30px;">
+            <button class="glow-button" type="submit">Submit Registration</button>
+        </div>
+    </form>
+</div>
+
+
+     <section id="enrollment">
+        <h2 class="section-title">Join Us! </h2>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Buenasher Learning Academy Project</p>
+    </footer>
+
+
+    <script src="server.js"></script>
+</body>
+</html>
